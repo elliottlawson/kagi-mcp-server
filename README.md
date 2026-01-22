@@ -91,6 +91,10 @@ Alternatively, if you've cloned the repository:
    - Command: npx github:elliottlawson/kagi-mcp-server
    - Environment Variables: KAGI_API_KEY=YOUR_API_KEY_HERE
 
+### Setup with Claude Code
+
+`claude mcp add --transport stdio kagi --env KAGI_API_KEY=YOUR_API_KEY_HERE -- npx github:elliottlawson/kagi-mcp-server`
+
 ### Ask an AI Assistant a Question Requiring Search
 
 For example: "Use Kagi to search for who was time's 2024 person of the year?"
